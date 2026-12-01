@@ -1,7 +1,42 @@
-> **Fork of [unifyai/continual-arc](https://github.com/unifyai/continual-arc)** — Continual-ARC, a continual-learning benchmark built on the three ARC-AGI editions (Apache-2.0, upstream credit: Daniel Lenton / unify).
->
-> **Modifications by Ovia Inc:** this reference note, added November 2026 as part of the collection-wide documentation pass; the expanded Ovia README treatment (Ovia section, story, topics and description) follows in the daily improvement queue. Upstream code and content are otherwise unchanged from the fork point, except where a later commit says so.
+# Ovia Inc — Continual-ARC (fork of unifyai/continual-arc)
 
+> **Fork of [unifyai/continual-arc](https://github.com/unifyai/continual-arc).** We maintain this fork of Continual-ARC, the continual learning benchmark built on the three ARC-AGI editions, published by unify. Upstream credit: Daniel Lenton and the unify team. Licence: Apache-2.0, preserved (see LICENSE). The code and content are unchanged from the fork point; the OVIA additions are this header and repository metadata only. Fork point: November 2026. Sync status, checked Nov 30, 2026: 1 commit ahead (this header), 18 behind upstream; no sync applied, the fork stands as the evaluated snapshot.
+
+<img src="assets/continual-arc-readme-banner-light.png" alt="Ovia Inc — Continual-ARC banner from the upstream project assets, a continual learning benchmark built on the ARC-AGI editions" width="100%"/>
+
+## What this is
+
+ARC-AGI measures how efficiently a system picks up a new skill from a few examples, but it serves each task once. Continual-ARC serves a lifelong stream built from the three ARC-AGI editions instead: the same tasks recur after dormant gaps with fresh instances while new tasks keep arriving. On each instance the learner may pay for one more demonstration or submit an answer, and may try again after a wrong one. The scoring prices that economy directly: on an instance the learner solves, a wrong answer and a demonstration each cost one; an instance it does not solve costs the whole budget of sixteen. The repository carries the benchmark itself, baselines, training and experiment code, recorded runs and results, and a public leaderboard at continual-arc.unify.ai, with a paper on arXiv (2611.14505).
+
+## OVIA Inc Studio Lab
+
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+
+We keep this fork on the research shelf, beside the agent collection. The question Continual-ARC asks is the question every long-running agent deployment eventually faces: does the system keep what it learned, and what does relearning cost when a skill comes back after a gap? A benchmark that prices demonstrations, retries and forgetting in one stream gives the lab a hard measure for continual learning claims, our own included, instead of a one-shot score.
+
+## Story
+
+Continual-ARC comes from unify, the team behind the unify router and a long line of work on getting more from models per unit of compute, and from researcher Daniel Lenton. The project starts from a gap in the ARC-AGI programme: a test served once cannot tell whether a system accumulates skill or merely performs in the moment. By rebuilding the three ARC-AGI editions as a recurring stream with dormant gaps, fresh instances and a priced budget for help, the benchmark turns continual learning into something measurable, with runs and a leaderboard published for anyone to check. We forked it in November 2026, during the ArXiv intake that brings evaluated research code into the collection, and we hold it as the reference point for the continual learning seat: what we evaluate here is whether agent systems genuinely improve with experience, and at what cost.
+
+## Languages
+
+### OVIA en français
+
+Nous maintenons ce fork de [unifyai/continual-arc](https://github.com/unifyai/continual-arc), le banc d'essai d'apprentissage continu construit sur les trois éditions d'ARC-AGI, publié par unify. Crédit en amont : Daniel Lenton et l'équipe unify. Licence Apache-2.0, conservée. Le code et le contenu sont inchangés depuis le point de fork; les ajouts d'OVIA se limitent à cet en-tête et aux métadonnées du dépôt.
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+
+ARC-AGI mesure l'efficacité avec laquelle un système acquiert une nouvelle compétence à partir de quelques exemples, mais chaque tâche n'y est servie qu'une fois. Continual-ARC sert plutôt un flux continu construit sur les trois éditions : les mêmes tâches reviennent après des pauses, avec des instances nouvelles, pendant que de nouvelles tâches arrivent. Chaque démonstration supplémentaire et chaque erreur ont un prix, et une instance non résolue coûte tout le budget de seize. Nous gardons ce fork sur l'étagère recherche : il donne au laboratoire une mesure exigeante de l'apprentissage continu, celui des agents qui doivent conserver ce qu'ils apprennent au fil du temps.
+
+### OVIA en español
+
+Mantenemos este fork de [unifyai/continual-arc](https://github.com/unifyai/continual-arc), el banco de pruebas de aprendizaje continuo construido sobre las tres ediciones de ARC-AGI, publicado por unify. Crédito original: Daniel Lenton y el equipo de unify. Licencia Apache-2.0, conservada. El código y el contenido no han cambiado desde el punto de fork; las aportaciones de OVIA se limitan a este encabezado y a los metadatos del repositorio.
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+
+ARC-AGI mide la eficiencia con la que un sistema adquiere una nueva habilidad a partir de unos pocos ejemplos, pero cada tarea se sirve una sola vez. Continual-ARC sirve en su lugar un flujo continuo construido sobre las tres ediciones: las mismas tareas regresan tras pausas, con instancias nuevas, mientras llegan tareas nuevas. Cada demostración adicional y cada error tienen un precio, y una instancia sin resolver cuesta todo el presupuesto de dieciséis. Guardamos este fork en la estantería de investigación: le da al laboratorio una medida exigente del aprendizaje continuo, el de los agentes que deben conservar lo que aprenden con el tiempo.
+
+---
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/continual-arc-readme-banner-dark.png">
