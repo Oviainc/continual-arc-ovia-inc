@@ -10,7 +10,7 @@ ARC-AGI measures how efficiently a system picks up a new skill from a few exampl
 
 ## OVIA Inc Studio Lab
 
-OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: technology that answers, learns, creates, immerses, protects and lasts, all of it managed end to end.
+OVIA is a studio and a lab that designs, builds and runs technology for anyone, in any domain: systems that answer, learn, create, immerse, secure and last, all of it managed end to end.
 
 We keep this fork on the research shelf, beside the agent collection. The question Continual-ARC asks is the question every long-running agent deployment eventually faces: does the system keep what it learned, and what does relearning cost when a skill comes back after a gap? A benchmark that prices demonstrations, retries and forgetting in one stream gives the lab a hard measure for continual learning claims, our own included, instead of a one-shot score.
 
@@ -24,7 +24,7 @@ Continual-ARC comes from unify, the team behind the unify router and a long line
 
 Nous maintenons ce fork de [unifyai/continual-arc](https://github.com/unifyai/continual-arc), le banc d'essai d'apprentissage continu construit sur les trois éditions d'ARC-AGI, publié par unify. Crédit en amont : Daniel Lenton et l'équipe unify. Licence Apache-2.0, conservée. Le code et le contenu sont inchangés depuis le point de fork; les ajouts d'OVIA se limitent à cet en-tête et aux métadonnées du dépôt.
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout.
 
 ARC-AGI mesure l'efficacité avec laquelle un système acquiert une nouvelle compétence à partir de quelques exemples, mais chaque tâche n'y est servie qu'une fois. Continual-ARC sert plutôt un flux continu construit sur les trois éditions : les mêmes tâches reviennent après des pauses, avec des instances nouvelles, pendant que de nouvelles tâches arrivent. Chaque démonstration supplémentaire et chaque erreur ont un prix, et une instance non résolue coûte tout le budget de seize. Nous gardons ce fork sur l'étagère recherche : il donne au laboratoire une mesure exigeante de l'apprentissage continu, celui des agents qui doivent conserver ce qu'ils apprennent au fil du temps.
 
@@ -32,7 +32,7 @@ ARC-AGI mesure l'efficacité avec laquelle un système acquiert une nouvelle com
 
 Mantenemos este fork de [unifyai/continual-arc](https://github.com/unifyai/continual-arc), el banco de pruebas de aprendizaje continuo construido sobre las tres ediciones de ARC-AGI, publicado por unify. Crédito original: Daniel Lenton y el equipo de unify. Licencia Apache-2.0, conservada. El código y el contenido no han cambiado desde el punto de fork; las aportaciones de OVIA se limitan a este encabezado y a los metadatos del repositorio.
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo ello gestionado de principio a fin.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier ámbito: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo ello gestionado de principio a fin.
 
 ARC-AGI mide la eficiencia con la que un sistema adquiere una nueva habilidad a partir de unos pocos ejemplos, pero cada tarea se sirve una sola vez. Continual-ARC sirve en su lugar un flujo continuo construido sobre las tres ediciones: las mismas tareas regresan tras pausas, con instancias nuevas, mientras llegan tareas nuevas. Cada demostración adicional y cada error tienen un precio, y una instancia sin resolver cuesta todo el presupuesto de dieciséis. Guardamos este fork en la estantería de investigación: le da al laboratorio una medida exigente del aprendizaje continuo, el de los agentes que deben conservar lo que aprenden con el tiempo.
 
